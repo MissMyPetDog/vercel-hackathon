@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-02-22T17:11:04Z",
+  "python": {
+    "version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "D:\\Python\\python.exe"
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel"
+  },
+  "checks": {
+    "imports": {
+      "numpy": {
+        "ok": true,
+        "error": null
+      },
+      "pandas": {
+        "ok": true,
+        "error": null
+      },
+      "torch": {
+        "ok": false,
+        "error": "ModuleNotFoundError: No module named 'torch'"
+      },
+      "sklearn": {
+        "ok": true,
+        "error": null
+      },
+      "matplotlib": {
+        "ok": true,
+        "error": null
+      },
+      "scipy": {
+        "ok": true,
+        "error": null
+      }
+    },
+    "numpy_compute": {
+      "ok": true,
+      "checksum_rounded": 162243.244927
+    },
+    "torch": {
+      "ok": false,
+      "error": "ModuleNotFoundError: No module named 'torch'"
+    },
+    "network": {
+      "ok": true,
+      "dns_example_com": "104.18.27.120",
+      "https_status": 200,
+      "https_first64_sha256": "28d96011ee470f499029eef9c29e1a9500f00548498c61029fcb5d8e83bfdfc6"
+    },
+    "file_io": {
+      "ok": true,
+      "wrote_bytes": 43,
+      "read_back_match": true
+    }
+  },
+  "elapsed_seconds": 9.241,
+  "status": "SUCCESS",
+  "fingerprint": "d8d8863933d91b841b9c9ff3b3496968569c93180483fd70c44e95e6f8f02345"
+}
